@@ -487,6 +487,8 @@ class DockerTool:
                 return "linux/amd64,linux/arm64"
             elif self.product == "couchbase-edge-server":
                 intver = self._intver()
+                print (f"couchbase-edge-server intver is: {intver}")
+                sys.exit()
                 if intver >= 10100:
                     return "linux/amd64,linux/arm64"
                 else:
